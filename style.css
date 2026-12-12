@@ -64,3 +64,6 @@ button {
 .post-card {
   border-left: 3px solid #1e293b;
 }
+.post-card:hover {
+  border-color: #1e293b;
+}
