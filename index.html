@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>API Explorer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="top-bar">
+      <h1>API Explorer</h1>
+      <p class="subtitle">Browse sample posts fetched from a public REST endpoint.</p>
+    </header>
+
+    <section class="controls">
+      <button id="loadBtn" type="button">Load Posts</button>
+      <span id="statusText" class="status-text"></span>
+    </section>
+
+    <section id="cardsGrid" class="cards-grid" aria-live="polite"></section>
+
+    <footer class="site-footer">
+      <p>Built while practicing Git workflows and UI updates.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
